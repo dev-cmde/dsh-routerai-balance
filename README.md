@@ -13,7 +13,8 @@
 ### Что показывает
 
 - **Баланс** — сколько средств осталось на счёте RouterAI.
-- **Расход** — сколько списано с момента запуска сессии.
+- **Расход** — сколько списано с момента, когда баланс этой сессии был впервые запомнен. У каждой сессии свой счётчик: новая сессия начинает с нуля, возврат в старую продолжает её расход.
+- **Сброс** — кнопка `↺` рядом с расходом обнуляет счётчик текущей сессии по текущему балансу.
 
 ### Настройка
 
@@ -60,7 +61,8 @@ A [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) plugin: yo
 ### What it shows
 
 - **Balance** — how much credit is left on the RouterAI account.
-- **Spend** — how much has been used since the session started.
+- **Spend** — how much has been used since this session's balance was first remembered. Every session has its own counter: a new session starts at zero, and returning to an old one continues its spend.
+- **Reset** — the `↺` button beside the spend resets the current session's counter to the current balance.
 
 ### Configuration
 
